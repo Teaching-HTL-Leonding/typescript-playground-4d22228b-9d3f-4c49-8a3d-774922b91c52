@@ -21,7 +21,7 @@ function mouseClicked() {
     fill("white")
     rect(0, 0, 500, 500)
     stroke("midnightblue");
-    strokeWeight(3)
+    strokeWeight(4)
     noFill()
     rect(20, 20, 100, 100)
     rect(150, 150, 100, 100)
@@ -38,6 +38,7 @@ function mouseClicked() {
     fill("midnightblue")
     text("V", 165, 105)
     text("V", 295, 235)
+
 
     if (mouseX > 140 && mouseX < 190 && watertop > 0) {
         if (mouseY > 80 && mouseY < 130) {
